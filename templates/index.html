@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyTech | Teclados Profesionales</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="darkveil-container"></div>
+    
+    <header>
+        <h1 class="logo-vibrante">KeyTech</h1>
+        <nav>
+            <div class="search-wrapper">
+                <div class="input-holder">
+                    <input type="text" class="search-input" placeholder="Buscar producto..." />
+                    <button class="search-icon" onclick="searchToggle(this, event);"><span></span></button>
+                </div>
+                <span class="close" onclick="searchToggle(this, event);"></span>
+            </div>
+
+            <a href="#">Inicio</a>
+
+            <div class="dropdown">
+                <button class="dropbtn">Teclados</button>
+                <div class="dropdown-content">
+                    <a href="#">Teclado Gamer RGB</a>
+                    <a href="#">Teclado Mecánico Pro</a>
+                    <a href="#">Teclado Oficina</a>
+                    <a href="#">Teclado Compacto 60%</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">Nosotros</button>
+                <div class="dropdown-content nosotros-panel">
+                    <div class="nosotros-grid">
+                        <div class="nosotros-box">
+                            <div class="box-header">
+                                <span class="icon">🚀</span>
+                                <h3>Misión</h3>
+                            </div>
+                            <p id="mision-text">Cargando misión...</p>
+                        </div>
+
+                        <div class="vertical-divider"></div>
+
+                        <div class="nosotros-box">
+                            <div class="box-header">
+                                <span class="icon">👁️</span>
+                                <h3>Visión</h3>
+                            </div>
+                            <p id="vision-text">Cargando visión...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">Contacto</button>
+                <div class="dropdown-content">
+                    <a href="mailto:or1438163@gmail.com" class="contacto-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" class="gmail-icon" alt="Gmail">
+                        or1438163@gmail.com
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Teclados de alto rendimiento</h2>
+        <p>Diseño profesional para gamers y oficinas</p>
+    </section>
+
+    <section class="productos">
+        <div class="card">
+            <h3>Teclado Gamer RGB</h3>
+            <p>Switches mecánicos y luces RGB.</p>
+            <button>Comprar</button>
+        </div>
+        <div class="card">
+            <h3>Teclado Oficina</h3>
+            <p>Elegante y silencioso.</p>
+            <button>Comprar</button>
+        </div>
+        <div class="card">
+            <h3>Mini Teclado 60%</h3>
+            <p>Compacto y portátil.</p>
+            <button>Comprar</button>
+        </div>
+    </section>
+
+    <section class="fundador">
+        <h2>Nuestro Fundador</h2>
+        <div class="fundador-card">
+            <h3>Ing. Omar Ramírez Romero</h3>
+            <p>
+                Fundador de KeyTech. Especialista en tecnología y desarrollo de 
+                teclados de alto rendimiento. Su visión es combinar diseño y rendimiento.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 KeyTech - Empresa de teclados</p>
+        <p>Propietario: Ing. Omar Ramírez Romero</p>
+    </footer>
+
+    <script type="module" src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
